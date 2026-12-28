@@ -1,0 +1,18 @@
+# IDE
+.idea/
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+dist/
+
+# Build output and downloads
+site/
+data/raw/
+web/data/
+
+# Documents
+*.pdf
+

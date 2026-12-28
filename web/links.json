@@ -1,0 +1,35 @@
+{
+  "explorer": {
+    "name": "Explorer",
+    "live": true,
+    "url": "https://lukapiljic.github.io/numerics-explorer/",
+    "chapters": {
+      "1": "01_floating_point",
+      "2": "02_interpolation",
+      "3": "03_quadrature",
+      "5": "05_odes"
+    }
+  },
+  "simulator": {
+    "name": "Simulator",
+    "live": true,
+    "url": "https://lukapiljic.github.io/numerics-simulator/",
+    "chapters": {
+      "2.1": "09_heat_equation",
+      "2.2": "14_time_integration",
+      "2.3": "15_finite_volumes",
+      "2.5": "16_finite_elements",
+      "3.4": "19_parallel_algorithms"
+    }
+  },
+  "predictor": {
+    "name": "Predictor",
+    "live": false,
+    "url": "https://lukapiljic.github.io/numerics-predictor/",
+    "chapters": {
+      "4.2": "21_uncertainty_quantification",
+      "4.5": "24_kernels_low_rank",
+      "5.2": "28_inverse_problems"
+    }
+  }
+}
