@@ -3,7 +3,11 @@
 > A wave is coming. How high will it be? Forecast a tsunami in your browser,
 > ruin the forecast with one careless decision, and find out how sure you can be.
 
-![A tsunami crosses the Pacific, computed live in the browser](docs/page.webp)
+## ▶ [Open the page: lukapiljic.github.io/numerics-enjoyer](https://lukapiljic.github.io/numerics-enjoyer/)
+
+Nothing to install, it runs in your browser.
+
+[![A tsunami crosses the Pacific, computed live in the browser](docs/page.webp)](https://lukapiljic.github.io/numerics-enjoyer/)
 
 *The earthquake is invented, the ocean is real. The wave on the map is computed
 live on your own device.*
